@@ -1,7 +1,7 @@
 import 'package:flutter/material.dart';
-import 'package:musicalapplication/mespages/home_page.dart';
-import 'package:musicalapplication/models/playlist_provider.dart';
-import 'package:musicalapplication/themes/theme_provider.dart';
+import 'package:tanya/mespages/home_page.dart';
+import 'package:tanya/models/playlist_provider.dart';
+import 'package:tanya/themes/theme_provider.dart';
 import 'package:provider/provider.dart';
 
 void main() {

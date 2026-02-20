@@ -1,4 +1,4 @@
-name: musicalapplication
+name: tanya
 description: "A new Flutter project."
 # The following line prevents the package from being accidentally published to
 # pub.dev using `flutter pub publish`. This is preferred for private packages.
@@ -52,7 +52,7 @@ dev_dependencies:
 flutter_icons:
   android: true
   ios: true
-  image_path: "assets/images/Floby.jpeg"
+  image_path: "assets/images/MissTanya.webp"
   adaptive_icon_background: "#ffffff" # couleur de fond pour Android
 
 # For information on the generic Dart part of this file, see the

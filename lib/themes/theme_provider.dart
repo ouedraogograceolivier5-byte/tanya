@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
-import 'package:musicalapplication/themes/light_mode.dart';
-import 'package:musicalapplication/themes/dark_mode.dart';
+import 'package:tanya/themes/light_mode.dart';
+import 'package:tanya/themes/dark_mode.dart';
 
 class ThemeProvider extends ChangeNotifier {
 

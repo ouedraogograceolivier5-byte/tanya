@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
-import 'package:musicalapplication/mespages/settings_page.dart';
-import 'package:musicalapplication/mespages/concepteur.dart';
+import 'package:tanya/mespages/settings_page.dart';
+import 'package:tanya/mespages/concepteur.dart';
 
 class MyDrawer extends StatelessWidget{
   const MyDrawer({super.key});

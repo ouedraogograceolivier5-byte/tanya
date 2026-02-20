@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
-import 'package:musicalapplication/components/neu_box.dart';
-import 'package:musicalapplication/models/playlist_provider.dart';
+import 'package:tanya/components/neu_box.dart';
+import 'package:tanya/models/playlist_provider.dart';
 import 'package:provider/provider.dart';
 
 class SongPage extends StatelessWidget {

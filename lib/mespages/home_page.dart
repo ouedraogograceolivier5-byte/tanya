@@ -1,9 +1,9 @@
 import 'package:flutter/material.dart';
-import 'package:musicalapplication/components/my_drawer.dart';
-import 'package:musicalapplication/models/playlist_provider.dart';
+import 'package:tanya/components/my_drawer.dart';
+import 'package:tanya/models/playlist_provider.dart';
 import 'package:provider/provider.dart';
-import 'package:musicalapplication/mespages/song_page.dart';
-import 'package:musicalapplication/models/song.dart';
+import 'package:tanya/mespages/song_page.dart';
+import 'package:tanya/models/song.dart';
 
 class HomePage extends StatefulWidget {
   const HomePage({super.key});
